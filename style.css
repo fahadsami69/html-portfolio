@@ -51,3 +51,8 @@ body{background:var(--bg)}
 footer p a{color:var(--blue)}
 @media(max-width:900px){.toolkit-grid,.service-grid{grid-template-columns:1fr 1fr}.timeline,.faq-list{margin-left:8%}}
 @media(max-width:620px){.toolkit-grid,.service-grid{grid-template-columns:1fr}.toolkit,.service-grid article{min-height:0}.toolkit h3,.service-grid h3{margin-top:24px}.timeline{margin-left:0}.timeline article{grid-template-columns:1fr;gap:9px;padding-left:22px}.github-panel{display:block;padding:27px}.github-panel .btn{display:inline-block;margin-top:25px}.faq-list{margin-left:0}.project-filters{gap:7px}.filter{padding:9px 10px;font-size:9px}.social-links{gap:16px}}
+
+.visual-3d{overflow:hidden;border-radius:50%;isolation:isolate;mask-image:radial-gradient(ellipse at center,#000 54%,rgba(0,0,0,.92) 68%,transparent 100%)}
+.visual-3d iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;pointer-events:none}
+@media(max-width:900px){.visual-3d{opacity:.42}}
+@media(max-width:620px){.visual-3d{opacity:.3;right:-220px}}
